@@ -1,3 +1,4 @@
+<!-- TODO: expand this README as the project develops -->
 # shop
 
 A project repository.
